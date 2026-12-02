@@ -336,6 +336,12 @@
       "url": "https://www.linkedin.com/jobs/view/product-manager-internship-opportunities-at-microsoft-4490349877",
       "alerted_at": "2026-11-12T18:26:28Z"
     },
+    "Microsoft|4496759738": {
+      "company": "Microsoft",
+      "title": "Product Design: Internship Opportunities for University Students",
+      "url": "https://www.linkedin.com/jobs/view/product-design-internship-opportunities-for-university-students-at-microsoft-4496759738",
+      "alerted_at": "2026-12-02T03:39:05Z"
+    },
     "NVIDIA|/job/US-CA-Santa-Clara/Product-Design-Intern--AI-Infrastructure---Summer-2027_JR2025784": {
       "company": "NVIDIA",
       "title": "Product Design Intern, AI Infrastructure - Summer 2027",
@@ -389,6 +395,12 @@
       "title": "Product Design Intern (USA)",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
       "alerted_at": "2026-11-10T02:48:26Z"
+    },
+    "Robinhood|8406644": {
+      "company": "Robinhood",
+      "title": "Product Design Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+      "alerted_at": "2026-12-02T03:39:05Z"
     },
     "Roblox|8143981": {
       "company": "Roblox",
@@ -445,6 +457,6 @@
       "alerted_at": "2026-11-17T08:14:37Z"
     }
   },
-  "count": 74,
-  "updated_at": "2026-11-18T08:25:04Z"
+  "count": 76,
+  "updated_at": "2026-12-02T03:39:05Z"
 }
